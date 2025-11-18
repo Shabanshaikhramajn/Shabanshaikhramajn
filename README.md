@@ -11,7 +11,7 @@
 ## 🚀 About Me
 
 I’m a **Flutter Developer with 3+ years of experience**, building fast, scalable and pixel-perfect mobile apps.  
-I am also having good knowledge of **Backend Developer (Spring Boot + Node.js)** and explore **DevOps (Docker, Jenkins, Ansible)**.
+I am also having good knowledge of **Backend (Spring Boot + Node.js)** and explore **DevOps (Docker, Jenkins, Ansible)**.
 
 💡 Passionate about **FinTech apps**, **payment integrations**, **clean architecture**, and **real-time systems**.  
 🔥 Strong believer in clean code, performance optimization & system design.
