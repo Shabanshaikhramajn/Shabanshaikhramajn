@@ -1,6 +1,6 @@
-<h1 align="center">👋 Hi, I'm Shaikh Shabanali</h1>
+# 👋 Hi, I'm Shaikh Shabanali
 
-<h3 align="center">🚀 Flutter Developer | Android/IOS Developer | DevOps Enthusiast</h3>
+### 🚀 Flutter Developer | Android/iOS Developer | DevOps Enthusiast
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Shabanshaikhramajn&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
@@ -10,13 +10,18 @@
 
 ## 🚀 About Me
 
-I’m a **Flutter Developer with 3+ years of experience**, building fast, scalable and pixel-perfect mobile apps.  
-I am also having good knowledge of **Backend (Spring Boot + Node.js)** and explore **DevOps (Docker, Jenkins, Ansible)**.
+I’m a **Flutter Developer with 3+ years of experience**, building fast, scalable and pixel-perfect mobile apps.
+
+I also have good knowledge of **Backend Development (Spring Boot + Node.js)** and explore **DevOps (Docker, Jenkins, Ansible)**.
 
 💡 Passionate about **FinTech apps**, **payment integrations**, **clean architecture**, and **real-time systems**.  
 🔥 Strong believer in clean code, performance optimization & system design.
 
+🌐 **Portfolio:** [https://shabanproject.netlify.app/](https://shabanproject.netlify.app/)
+
 ---
+
+
 
 ## 🛠️ Tech Stack
 
