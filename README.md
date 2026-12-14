@@ -10,7 +10,7 @@
 
 ## 🚀 About Me
 
-I’m a **Flutter Developer with 3+ years of experience**, building fast, scalable and pixel-perfect mobile apps.
+I’m a **Flutter Developer with 5+ years of experience**, building fast, scalable and pixel-perfect mobile apps.
 
 I also have good knowledge of **Backend Development (Spring Boot + Node.js)** and explore **DevOps (Docker, Jenkins, Ansible)**.
 
